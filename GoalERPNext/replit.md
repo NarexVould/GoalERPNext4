@@ -282,7 +282,7 @@ Body: FormData { photo, signature, deliveredQty }
 
 ### Prerequisites
 - Node.js 20+
-- PostgreSQL database (provided by Replit)
+- PostgreSQL database (Replit Helium, Neon, or standard PostgreSQL)
 
 ### Setup
 ```bash
@@ -297,8 +297,20 @@ npm run dev
 ```
 
 ### Environment Variables
-- `DATABASE_URL` - PostgreSQL connection string (auto-configured)
-- `SESSION_SECRET` - Session encryption key (auto-configured)
+- `DATABASE_URL` - PostgreSQL connection string (auto-configured in Replit)
+- `SESSION_SECRET` - Session encryption key (auto-configured in Replit)
+
+### Database Configuration
+The application supports three database configurations:
+1. **Neon PostgreSQL** - For production deployments (DATABASE_URL contains 'neon.tech')
+2. **Standard PostgreSQL** - For Replit development (Helium) or other PostgreSQL servers
+3. **Auto-detection** - Automatically selects the correct driver based on DATABASE_URL
+
+### Replit-Specific Configuration
+- **Port**: Server runs on port 5000 (configurable via PORT env variable)
+- **Host**: Binds to `0.0.0.0` to work with Replit's proxy
+- **HMR**: Vite hot-module-replacement configured for Replit's environment
+- **Database**: Uses Replit's built-in PostgreSQL (Helium) in development
 
 ## الميزات القادمة | Upcoming Features
 
@@ -340,6 +352,6 @@ For issues or feature requests, please contact:
 
 ---
 
-**Last Updated:** 2025-01-10  
+**Last Updated:** 2025-11-14  
 **Version:** 1.0.0 (MVP)  
-**Status:** Phase 1 Complete - Frontend ✅ | Backend In Progress 🔨
+**Status:** Phase 1 Complete - Frontend ✅ | Backend In Progress 🔨 | Replit Environment ✅

@@ -20,9 +20,9 @@ export default defineConfig({
     host: "0.0.0.0",
     port: 5173,
     strictPort: false,
-    hmr: {
+    hmr: process.env.REPL_ID ? {
       clientPort: 443,
-    },
+    } : undefined,
     fs: {
       strict: true,
       deny: ["**/.*"]

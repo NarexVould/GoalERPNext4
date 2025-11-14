@@ -1,6 +1,41 @@
+# Dependencies
 node_modules
+
+# Build outputs
 dist
-.DS_Store
 server/public
+
+# Environment variables
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+server.log
+
+# Database
+pglite-data/
+*.sqlite
+*.db
+
+# Misc
 vite.config.ts.*
-*.tar.gzattached_assets/
+*.tar.gz
+.cache
+
+# Keep attached_assets directory structure but ignore files
+attached_assets/*
+!attached_assets/.gitkeep
