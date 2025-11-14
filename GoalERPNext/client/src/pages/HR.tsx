@@ -195,6 +195,7 @@ export default function HR() {
         <TabsList>
           <TabsTrigger value="workers">{t('hr.workers')}</TabsTrigger>
           <TabsTrigger value="attendance">{t('hr.attendance')}</TabsTrigger>
+          <TabsTrigger value="pointage">{t('hr.pointage')}</TabsTrigger>
           <TabsTrigger value="payroll">{t('hr.payroll')}</TabsTrigger>
         </TabsList>
 
@@ -367,6 +368,45 @@ export default function HR() {
                   )}
                 </TableBody>
               </Table>
+            </CardContent>
+          </Card>
+        </TabsContent>
+
+        <TabsContent value="pointage" className="space-y-4">
+          <Card>
+            <CardHeader>
+              <div className="flex justify-between items-center">
+                <div>
+                  <CardTitle>{t('hr.pointage')}</CardTitle>
+                  <CardDescription>Monthly timesheet tracking with daily hours and salary calculations</CardDescription>
+                </div>
+                <div className="flex gap-2">
+                  <Button variant="outline">
+                    <Calendar className="mr-2 h-4 w-4" />
+                    Select Month
+                  </Button>
+                  <Button>
+                    <Download className="mr-2 h-4 w-4" />
+                    Export PDF
+                  </Button>
+                  <Button variant="outline">
+                    <FileSpreadsheet className="mr-2 h-4 w-4" />
+                    Export Excel
+                  </Button>
+                </div>
+              </div>
+            </CardHeader>
+            <CardContent>
+              <div className="overflow-x-auto">
+                <div className="text-center text-muted-foreground py-8">
+                  <ClipboardList className="mx-auto h-12 w-12 mb-4 opacity-50" />
+                  <p className="text-lg font-medium">Pointage Timesheet Grid</p>
+                  <p className="text-sm mt-2">Monthly employee attendance tracking grid will appear here</p>
+                  <p className="text-xs mt-2 text-muted-foreground">
+                    Features: Employee details, daily hours matrix, totals, and salary calculations
+                  </p>
+                </div>
+              </div>
             </CardContent>
           </Card>
         </TabsContent>
