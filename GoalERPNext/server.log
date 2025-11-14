@@ -1,0 +1,5 @@
+nohup: ignoring input
+$ NODE_ENV=development tsx server/index.ts
+📊 Using PGlite local PostgreSQL database
+Fri, 14 Nov 2025 10:35:21 GMT express-session deprecated req.secret; provide secret option at file:/home/project/GoalERPNext3/GoalERPNext2/GoalERPNext/server/index.ts:1:461
+10:35:21 AM [express] serving on port 5000
